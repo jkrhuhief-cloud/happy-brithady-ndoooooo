@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تنضيف البيت</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}
+body{margin:0;background:#e9e1d3;font-family:Cairo,Tahoma,sans-serif;padding:env(safe-area-inset-top,0px) 0 env(safe-area-inset-bottom,0px)}
+.pg{max-width:980px;margin:0 auto;padding:12px;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;background:#fff;border-inline:3px solid #2b1d2f}
+.p{border:4px solid #2b1d2f;background:#fff;overflow:hidden}
+.p svg{display:block;width:100%;height:auto}
+.w6{grid-column:span 6}.w3{grid-column:span 3}
+@media(max-width:620px){.w3{grid-column:span 6}}
+.end{text-align:center;padding:22px 12px calc(28px + env(safe-area-inset-bottom,0px))}
+.btn{display:inline-block;font:600 1.3rem/1 Cairo,Tahoma,sans-serif;background:#e8553d;color:#fff;text-decoration:none;padding:14px 34px;border-radius:999px;box-shadow:0 4px 0 rgba(0,0,0,.2)}
+.btn:hover{filter:brightness(1.08)}.btn:focus-visible{outline:3px solid #2b1d2f;outline-offset:3px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="cat" viewBox="0 0 64 64">
+<g stroke="#3b2a4a" stroke-opacity=".35" stroke-width="1">
+<path d="M46 52C63 50 62 32 54 27" fill="none" stroke-width="6" stroke-linecap="round" style="stroke:var(--t,var(--c))"/>
+<ellipse cx="32" cy="47" rx="16" ry="12" style="fill:var(--c)"/>
+<ellipse cx="23" cy="45" rx="7" ry="6" style="fill:var(--p)"/>
+<ellipse cx="32" cy="51" rx="6" ry="7" style="fill:var(--m)"/>
+<polygon points="16,22 19,4 31,15" style="fill:var(--ec,var(--c))"/><polygon points="48,22 45,4 33,15" style="fill:var(--ec,var(--c))"/>
+<polygon points="19,17 20,9 27,15" style="fill:var(--e)" stroke="none"/><polygon points="45,17 44,9 37,15" style="fill:var(--e)" stroke="none"/>
+<circle cx="32" cy="27" r="15" style="fill:var(--c)"/>
+<circle cx="25" cy="20" r="6" style="fill:var(--p)" stroke="none"/>
+<ellipse cx="32" cy="33" rx="8" ry="6" style="fill:var(--m)" stroke="none"/>
+<circle cx="25" cy="26" r="3.2" fill="#ffe27a"/><circle cx="39" cy="26" r="3.2" fill="#ffe27a"/>
+<circle cx="25" cy="26" r="1.5" fill="#2b1d2f" stroke="none"/><circle cx="39" cy="26" r="1.5" fill="#2b1d2f" stroke="none"/>
+<polygon points="30,31 34,31 32,34" fill="#e88fa0" stroke="none"/><ellipse cx="21" cy="33" rx="3" ry="2" fill="#ff9aa2" opacity=".6" stroke="none"/><ellipse cx="43" cy="33" rx="3" ry="2" fill="#ff9aa2" opacity=".6" stroke="none"/>
+<path d="M32 34Q29 37 27 35M32 34Q35 37 37 35M18 31L8 29M18 34L8 36M46 31L56 29M46 34L56 36" fill="none" stroke="#2b1d2f" stroke-opacity=".6"/>
+</g></symbol>
+<symbol id="gA" viewBox="0 0 60 120"><g stroke="#3b2a4a" stroke-opacity=".3">
+<path d="M12 30Q12 6 30 6Q48 6 48 30L52 74L41 74L40 42L20 42L19 74L8 74Z" style="fill:#4a2c1f"/>
+<path d="M19 74Q14 94 24 92Q22 82 24 74M41 74Q46 94 36 92Q38 82 36 74" fill="none" stroke-width="0"/>
+<rect x="22" y="98" width="6" height="18" fill="#ffeadb"/><rect x="33" y="98" width="6" height="18" fill="#ffeadb"/>
+<ellipse cx="25" cy="117" rx="6" ry="3" fill="#7a3b3b"/><ellipse cx="36" cy="117" rx="6" ry="3" fill="#7a3b3b"/>
+<path d="M18 52L42 52L53 100L7 100Z" style="fill:var(--d,#a78bfa)"/>
+<path d="M18 56L8 84M42 56L52 84" stroke="#ffeadb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="30" cy="30" r="14" fill="#ffeadb"/>
+<path d="M16 27Q30 6 44 27Q30 17 16 27Z" fill="#4a2c1f"/>
+<circle cx="25" cy="32" r="1.7" fill="#2b1d2f" stroke="none"/><circle cx="35" cy="32" r="1.7" fill="#2b1d2f" stroke="none"/>
+<circle cx="21" cy="37" r="3" fill="#ff9aa2" stroke="none" opacity=".6"/><circle cx="39" cy="37" r="3" fill="#ff9aa2" stroke="none" opacity=".6"/>
+<path d="M26 38Q30 42 34 38" fill="none" stroke="#2b1d2f"/></g></symbol>
+<symbol id="gB" viewBox="0 0 60 120"><g stroke="#3b2a4a" stroke-opacity=".3">
+<circle cx="30" cy="9" r="8" fill="#b5651d"/>
+<rect x="22" y="98" width="6" height="18" fill="#ffeadb"/><rect x="33" y="98" width="6" height="18" fill="#ffeadb"/>
+<ellipse cx="25" cy="117" rx="6" ry="3" fill="#2d6f8c"/><ellipse cx="36" cy="117" rx="6" ry="3" fill="#2d6f8c"/>
+<path d="M20 52L40 52L50 100L10 100Z" style="fill:var(--d,#ffd23f)"/><rect x="20" y="62" width="20" height="5" fill="#e8553d" stroke="none"/>
+<path d="M20 56L10 84M40 56L50 84" stroke="#ffeadb" stroke-width="6" stroke-linecap="round"/>
+<circle cx="30" cy="30" r="14" fill="#ffeadb"/>
+<path d="M15 30Q14 10 30 10Q46 10 45 30Q40 18 30 20Q20 18 15 30Z" fill="#b5651d"/>
+<circle cx="25" cy="32" r="1.7" fill="#2b1d2f" stroke="none"/><circle cx="35" cy="32" r="1.7" fill="#2b1d2f" stroke="none"/>
+<circle cx="21" cy="37" r="3" fill="#ff9aa2" stroke="none" opacity=".6"/><circle cx="39" cy="37" r="3" fill="#ff9aa2" stroke="none" opacity=".6"/>
+<path d="M25 38Q30 44 35 38Z" fill="#fff"/></g></symbol>
+<symbol id="rab" viewBox="0 0 60 60"><g stroke="#3b2a4a" stroke-opacity=".35">
+<ellipse cx="22" cy="14" rx="5" ry="13" fill="#fff"/><ellipse cx="38" cy="14" rx="5" ry="13" fill="#fff"/>
+<ellipse cx="22" cy="15" rx="2.5" ry="9" fill="#ffc2cf" stroke="none"/><ellipse cx="38" cy="15" rx="2.5" ry="9" fill="#ffc2cf" stroke="none"/>
+<circle cx="50" cy="48" r="6" fill="#fff"/><ellipse cx="30" cy="46" rx="18" ry="12" fill="#fff"/>
+<circle cx="30" cy="32" r="12" fill="#fff"/>
+<circle cx="25" cy="30" r="2" fill="#2b1d2f" stroke="none"/><circle cx="35" cy="30" r="2" fill="#2b1d2f" stroke="none"/>
+<ellipse cx="30" cy="35" rx="2.5" ry="1.8" fill="#ff8fa3" stroke="none"/><path d="M30 37Q27 40 25 38M30 37Q33 40 35 38" fill="none"/></g></symbol>
+<pattern id="tone" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3.5" cy="3.5" r="1.3" fill="#8a5a3a" opacity=".18"/></pattern></defs></svg>
+<main class="pg">
+<div class="p w6"></div><div class="p w3"></div><div class="p w3"></div><div class="p w6"></div><div class="p w3"></div><div class="p w3"></div><div class="p w6"></div>
+</main>
+<div class="end"><a class="btn" href="ndo4.html" dir="ltr">Click here</a></div>
+<script>
+const cats=[
+{n:'زنجبيل',l:'قطة برتقالية',r:'مسؤولة البلالين. نفخت اتنين وخدت الثالث في بقها وجريت.',c:'#f0932b',p:'#d9731a',m:'#ffe3c4',e:'#ffb3b3',x:255,y:280,w:90},
+{n:'ليل',l:'قطة سودا',r:'حارسة السر. محدش عرف منها حاجة، حتى بوبو.',c:'#2e2a33',p:'#2e2a33',m:'#3d3844',e:'#8a5a6a',x:95,y:160,w:80},
+{n:'غيمة',l:'قطة بيضا',r:'مسؤولة فرش المفرش. نامت عليه الأول عشان تتأكد إنه ناعم.',c:'#ffffff',p:'#f3f3f3',m:'#ffffff',e:'#ffc2cf',x:700,y:245,w:100},
+{n:'دخان',l:'قطة رمادي',r:'مسؤولة الموسيقى. بتخرخر بإيقاع ثابت وبتفتكر نفسها فرقة.',c:'#9aa0ab',p:'#7d8390',m:'#c7ccd4',e:'#ffb3b3',x:40,y:520,w:120},
+{n:'أفروديت',l:'قطة مبقعة برتقالي وأبيض',r:'مسؤولة تدوق الكيك. أكلت من الحتة اللي ورا من غير ما حد يشوف.',c:'#ffffff',p:'#f0932b',m:'#ffffff',e:'#ffb3b3',x:190,y:540,w:115},
+{n:'قهوة',l:'قطة سيامي',r:'مسؤولة الدعوات. كتبتها كلها بمياو واحد طويل.',c:'#f1e2c8',p:'#f1e2c8',m:'#8a6a52',e:'#d9a0a0',t:'#8a6a52',ec:'#8a6a52',x:560,y:520,w:120},
+{n:'بدلة',l:'قطة توكسيدو',r:'بتستقبل الضيوف على الباب بشياكة، وبتحس إنها الأهم في الحفلة.',c:'#2e2a33',p:'#2e2a33',m:'#ffffff',e:'#ffb3b3',t:'#2e2a33',x:690,y:515,w:105}];
+const o='#2b1d2f';
+const st=c=>`--c:${c.c};--p:${c.p};--m:${c.m};--e:${c.e}${c.t?';--t:'+c.t:''}${c.ec?';--ec:'+c.ec:''}`;
+const fl=(x,w,f)=>f?` transform="translate(${2*x+w} 0) scale(-1 1)"`:'';
+const cat=(i,x,y,w,f)=>`<use href="#cat" x="${x}" y="${y}" width="${w}" height="${w}" style="${st(cats[i])}"${fl(x,w,f)}/>`;
+const gal=(x,y,w,d,t)=>`<use href="#${t||'gA'}" x="${x}" y="${y}" width="${w}" height="${2*w}" style="--d:${d}"/>`;
+const rab=(x,y,w,f)=>`<use href="#rab" x="${x}" y="${y}" width="${w}" height="${w}"${fl(x,w,f)}/>`;
+const bub=(cx,y,L,tx,ty,k)=>{const w=Math.max(...L.map(l=>l.length))*7.4+32,h=L.length*21+16,x=cx-w/2,bx=Math.min(Math.max(tx,x+22),x+w-22),sw=k==='s'?4:2.5;
+const T=L.map((l,i)=>`<tspan x="${cx}" y="${y+23+i*21}">${l}</tspan>`).join('');
+const txt=`<text direction="rtl" text-anchor="middle" font-family="Cairo,Tahoma,sans-serif" font-weight="600" font-size="15" fill="${o}">${T}</text>`;
+if(k==='t'){const ey=y+h,dx=tx-bx,dy=ty-ey;return `<g><circle cx="${bx+dx*.45}" cy="${ey+dy*.4+3}" r="5" fill="#fff" stroke="${o}" stroke-width="2"/><circle cx="${bx+dx*.8}" cy="${ey+dy*.75}" r="3.5" fill="#fff" stroke="${o}" stroke-width="2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h/2}" fill="#fff" stroke="${o}" stroke-width="2.5" stroke-dasharray="7 4"/>${txt}</g>`}
+return `<g><path d="M${bx-9} ${y+h-2}L${tx} ${ty}L${bx+9} ${y+h-2}Z" fill="#fff" stroke="${o}" stroke-width="${sw}" stroke-linejoin="round"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="14" fill="#fff" stroke="${o}" stroke-width="${sw}"/><rect x="${bx-8}" y="${y+h-sw-1}" width="16" height="${sw+3}" fill="#fff"/>${txt}</g>`};
+const sfx=(x,y,t,r,sz,c)=>`<text x="${x}" y="${y}" transform="rotate(${r} ${x} ${y})" direction="rtl" text-anchor="middle" font-family="Lalezar,Cairo,sans-serif" font-size="${sz}" fill="${c||'#ffd23f'}" stroke="${o}" stroke-width="6" paint-order="stroke" stroke-linejoin="round">${t}</text>`;
+const spd=(cx,cy,n,a,b)=>{let p='';for(let i=0;i<n;i++){const t=i/n*6.283,r1=a+(i*37)%17,r2=b+(i*53)%40;p+=`M${(cx+r1*Math.cos(t)).toFixed(0)} ${(cy+r1*Math.sin(t)).toFixed(0)}L${(cx+r2*Math.cos(t)).toFixed(0)} ${(cy+r2*Math.sin(t)).toFixed(0)}`}return `<path d="${p}" stroke="${o}" stroke-width="1.6" opacity=".22" fill="none"/>`};
+const broom=(x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-2.5" y="-75" width="5" height="75" fill="#8a5a3a"/><path d="M-11 0H11L17 24H-17Z" fill="#e0b050" stroke="${o}" stroke-width="1.5"/></g>`;
+const mop=(x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-2.5" y="-75" width="5" height="75" fill="#8a5a3a"/><path d="M-14 0H14L18 22L12 16L6 24L0 16L-6 24L-12 16L-18 22Z" fill="#cfd8dc" stroke="${o}" stroke-width="1.5"/></g>`;
+const duster=(x,y,a)=>`<g transform="translate(${x} ${y}) rotate(${a})"><rect x="-2" y="-40" width="4" height="40" fill="#8a5a3a"/><ellipse cx="0" cy="-48" rx="14" ry="10" fill="#ff9aa2" stroke="${o}" stroke-width="1.5"/></g>`;
+const bucket=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-22 -34H22L16 0H-16Z" fill="#4aa8e8" stroke="${o}" stroke-width="2"/><circle cx="-8" cy="-40" r="7" fill="#fff" stroke="${o}" stroke-width="1.5"/><circle cx="6" cy="-47" r="5" fill="#fff" stroke="${o}" stroke-width="1.5"/></g>`;
+const sponge=(x,y)=>`<rect x="${x}" y="${y}" width="22" height="14" rx="3" fill="#ffd23f" stroke="${o}" stroke-width="1.5"/>`;
+const clock=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" stroke="${o}" stroke-width="4"/><path d="M${x} ${y}V${y-r*.62}M${x} ${y}L${x+r*.45} ${y+r*.2}" stroke="${o}" stroke-width="4" stroke-linecap="round"/><circle cx="${x}" cy="${y}" r="3" fill="${o}"/>`;
+const spk=(x,y,s)=>`<polygon points="${x},${y-s} ${x+s*.25},${y-s*.25} ${x+s},${y} ${x+s*.25},${y+s*.25} ${x},${y+s} ${x-s*.25},${y+s*.25} ${x-s},${y} ${x-s*.25},${y-s*.25}" fill="#ffd23f" stroke="${o}" stroke-width="1"/>`;
+const puff=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c7ccd4" opacity=".85"/>`;
+const drop=(x,y)=>`<path d="M${x} ${y}Q${x+8} ${y+12} ${x} ${y+16}Q${x-8} ${y+12} ${x} ${y}Z" fill="#7fd0ff" stroke="${o}" stroke-width="1.5"/>`;
+const cap=(x,y,t)=>{const w=t.length*7.2+24;return `<rect x="${x}" y="${y}" width="${w}" height="28" fill="#fffbe0" stroke="${o}" stroke-width="2.5"/><text x="${x+w/2}" y="${y+19}" direction="rtl" text-anchor="middle" font-family="Cairo,Tahoma,sans-serif" font-weight="600" font-size="14" fill="${o}">${t}</text>`};
+const room=(w,h,fy)=>`<rect width="${w}" height="${fy}" fill="#ffe6bf"/><rect y="${fy}" width="${w}" height="${h-fy}" fill="#d9a066"/><rect y="${fy}" width="${w}" height="6" fill="#fff" opacity=".7"/><path d="M0 ${fy+45}H${w}M0 ${fy+95}H${w}" stroke="#b9824c" stroke-width="3"/><rect width="${w}" height="${fy}" fill="url(#tone)"/>`;
+const out=(w,h,gy)=>`<rect width="${w}" height="${gy}" fill="#9fd8f5"/><rect width="${w}" height="${gy}" fill="url(#tone)"/><ellipse cx="${w*.25}" cy="40" rx="48" ry="14" fill="#fff"/><ellipse cx="${w*.75}" cy="62" rx="56" ry="14" fill="#fff"/><rect y="${gy}" width="${w}" height="${h-gy}" fill="#8fd36a"/><path d="M0 ${gy+70}H${w}V${gy+110}H0Z" fill="#e8dcc0"/>`;
+const win=(x,y,s,k)=>`<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="6" fill="#fff" stroke="${o}" stroke-width="2.5"/><rect x="${x+7}" y="${y+7}" width="${s-14}" height="${s-14}" fill="${k}"/><path d="M${x+s/2} ${y+7}V${y+s-7}M${x+7} ${y+s/2}H${x+s-7}" stroke="#fff" stroke-width="5"/>`;
+const lie=(i,x,y,w,a)=>`<g transform="rotate(${a} ${x+w/2} ${y+w/2})">${cat(i,x,y,w)}</g>`;
+const Y='#ffd23f',NP='#ff9aa2';
+const P=[];
+P[0]=[800,300,room(800,300,205)+win(600,30,110,'#ffb86b')+`<circle cx="655" cy="105" r="20" fill="${Y}"/>`+cap(8,8,'صباح يوم مميز... والكل متجمّع في سرّية!')+gal(40,105,80,Y)+rab(165,205,62)+[0,1,2,3,4,5,6].map(i=>cat(i,240+i*78,200,68)).join('')+bub(150,46,['اسمعوا كويس يا جماعة!','النهارده عيد ميلاد ندو!'],85,114)+bub(345,130,['أنا عارف! أنا عارف!'],196,210)+bub(520,110,['ميااو؟! ندو مين؟!'],430,205)+bub(690,148,['هتبقى فيه كيكة؟!'],664,205)];
+P[1]=[400,300,room(400,300,200)+gal(20,95,85,Y)+rab(110,215,55)+cat(0,180,205,70)+cat(1,250,200,70)+cat(2,320,208,68)+drop(250,200)+bub(215,8,['الخطة بسيطة: أنا هاخد ندو','وأخرجها برا طول النهار!'],66,104)+bub(235,78,['وإنتو تنضفوا البيت كله','وتزينوه... من غير ما حد يحس!'],84,150)+bub(300,150,['إحنا؟! ننضّف؟!'],215,208,'s')];
+P[2]=[400,300,out(400,300,185)+`<path d="M100 224H276" stroke="${o}" stroke-width="11" stroke-linecap="round"/><path d="M100 224H276" stroke="#ffeadb" stroke-width="7" stroke-linecap="round"/>`+gal(35,115,78,'#ff8c1a','gB')+gal(265,105,84,Y)+drop(352,128)+bub(110,10,['رايحين فين يا طوطي؟','أنا لسه ما فطرتش!'],75,118)+bub(300,10,['هتفطري برا! يلا يلا!','وبلاش أسئلة كتير!'],305,106)];
+P[3]=[800,420,room(800,420,255)+spd(400,300,36,200,420)+win(630,55,120,'#9fd8f5')+cat(1,650,95,80)+sponge(640,128)+spk(715,90,9)+spk(740,140,7)+`<rect x="385" y="178" width="105" height="10" fill="#c9a06a" stroke="${o}" stroke-width="2"/>`+cat(6,395,93,85)+duster(488,165,35)+cat(0,30,255,100)+broom(150,372,-25)+sfx(215,405,'ووووش!',-6,32)+cat(2,215,235,95)+duster(318,312,25)+puff(345,262,8)+puff(365,250,6)+cat(3,390,290,100)+mop(505,402,-18)+bucket(575,405,1)+sfx(470,412,'سكرب سكرب!',-4,26,'#fff')+cat(4,490,230,95)+duster(600,300,-20)+puff(625,262,7)+spk(610,230,8)+cat(5,650,285,105)+bucket(765,395,1.1)+drop(745,300)+bub(520,22,['الشباك لازم يلمّع!'],665,100)+bub(300,28,['الأعلى عليا!'],410,100)+bub(300,105,['الغبار ده عدوي الشخصي!'],255,232)+bub(600,125,['الرف ده عمره ما اتنضف!'],540,232)+bub(120,165,['بكنس بأقصى سرعة!'],85,258)+bub(400,215,['أنا بمسح الأرض مرتين!'],430,294)+bub(700,225,['الجردل تقيل أوي...'],700,292)];
+P[4]=[400,300,room(400,300,205)+clock(335,62,40)+spd(120,200,30,70,200)+rab(40,115,150)+drop(190,125)+cat(2,225,180,115)+sfx(150,288,'هه... هه...',-4,20,'#fff')+bub(130,10,['باقي ساعتين بس!','الوقت بيجري يا جماعة!'],95,114,'s')+bub(290,108,['ميااو... مش قادرة','الفرشة تقيلة أوي!'],275,182)];
+P[5]=[400,300,out(400,300,185)+`<path d="M244 222L260 222L252 250Z" fill="#e0aa7e" stroke="${o}" stroke-width="1.5"/><circle cx="252" cy="214" r="11" fill="${NP}" stroke="${o}" stroke-width="1.5"/><circle cx="252" cy="203" r="9" fill="#fff" stroke="${o}" stroke-width="1.5"/>`.replace(/^/,'')+'',];
+P[5][2]=out(400,300,185)+gal(40,140,70,'#ff8c1a','gB')+gal(245,135,72,Y)+`<path d="M244 222L260 222L252 250Z" fill="#e0aa7e" stroke="${o}" stroke-width="1.5"/><circle cx="252" cy="214" r="11" fill="${NP}" stroke="${o}" stroke-width="1.5"/><circle cx="252" cy="203" r="9" fill="#fff" stroke="${o}" stroke-width="1.5"/>`+bub(105,10,['ليه بتبصي في الساعة','كل شوية يا طوطي؟'],70,138)+bub(300,10,['هه؟! لا لا مفيش!','تعالي نشتري آيس كريم!'],285,134)+bub(285,80,['يا رب القطط يخلصوا بسرعة...'],285,140,'t');
+P[6]=[800,300,room(800,300,200)+cap(8,8,'بعد ساعتين من الشغل الشاق...')+`<rect x="335" y="182" width="130" height="40" rx="4" fill="#c9a06a" stroke="${o}" stroke-width="2.5"/>`+rab(350,84,100)+[80,-75,95,-85,70,-90,85].map((a,i)=>lie(i,30+i*108,215,80,a)).join('')+[[120,70,12],[300,120,10],[700,50,14],[750,150,10],[60,150,9],[500,160,9]].map(a=>spk(...a)).join('')+drop(60,205)+drop(500,215)+bub(560,40,['خلصنا! البيت بقى بيلمّع!','دلوقتي... وقت الزينة!'],430,120,'s')+bub(180,150,['ميااو... خلاص هموت!'],178,235)+bub(600,150,['عايزة أنام أسبوع!'],610,235)];
+document.querySelectorAll('.p').forEach((d,i)=>{const [w,h,c]=P[i];d.innerHTML=`<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="لوحة ${i+1}">${c}</svg>`});
+</script>
+<audio id="bgm" loop preload="auto"></audio>
+<script>
+(()=>{const a=document.getElementById('bgm');
+a.src=encodeURI('vidssave.com خليني جنبك خليني في حضن قلبك خليني .. ام كلثوم (امل حياتي) 48KBPS.mp3');
+a.addEventListener('loadedmetadata',()=>{try{const t=parseFloat(localStorage.getItem('bgmT'));if(t>0&&t<a.duration)a.currentTime=t}catch(e){}},{once:true});
+const go=()=>{a.play().catch(()=>{})};
+go();
+['click','touchstart','keydown'].forEach(ev=>addEventListener(ev,go,{once:true}));
+addEventListener('pagehide',()=>{try{localStorage.setItem('bgmT',a.currentTime)}catch(e){}});
+})();
+</script>
+</body>
+</html>
